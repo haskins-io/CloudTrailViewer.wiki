@@ -53,3 +53,24 @@ Another feature is quickly showing a chart of the top X, you do this by defining
 }
 ```
 This menu will show a chart that has the top X (defaults to 5) eventNames in all the logs scanned.
+
+You can also set up a menu to look for specific phrase within an event, you do this like this:
+
+```
+{
+    "Menus": [
+        {
+            "Menu": "Scan",
+            "Name": "Find Lemming",
+            "Contains": "FreeformFilter:lemming"
+        }
+    ]
+}
+```
+
+The FreeformFilter tries to match the string anywhere with the event, if you wish to narrow your search scope down you could try this filters:
+
+* AccountFilter
+* EventNameFilter
+* RegionFilter
+* UsernameFilter
