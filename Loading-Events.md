@@ -1,0 +1,1 @@
+There are two ways of loading events into the application
