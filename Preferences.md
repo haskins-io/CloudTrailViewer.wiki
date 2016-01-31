@@ -1,4 +1,3 @@
-# Preferences
 ##AWS Accounts
 In order to load file from an S3 bucket you will need to provide AWS IAM API credentials. You provide these via the Preference dialog. In the AWS section of the Preferences click the **+** button in the displayed form enter:
 
