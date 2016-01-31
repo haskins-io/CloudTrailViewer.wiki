@@ -1,4 +1,3 @@
-#Features
 CloudTrail Viewer provides the following feature to help you read and analyse the loaded CloudTrial logs. Clicking the Question Mark at the top right of the application will bring up a help window for the selected feature.
 
 ##Table View
